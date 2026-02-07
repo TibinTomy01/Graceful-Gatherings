@@ -1,0 +1,85 @@
+{% load static %}
+<div class="page-sidebar">
+    <!-- START X-NAVIGATION -->
+    <ul class="x-navigation">
+        <li class="xn-logo">
+            <a href="index.html">ZION</a>
+            <a href="#" class="x-navigation-control"></a>
+        </li>
+        <li class="xn-profile">
+            <a href="#" class="profile-mini">
+                <img src="{% static 'assets_admin/assets/images/users/avatar.jpg' %}" alt="John Doe"/>
+            </a>
+            <div class="profile">
+                <div class="profile-image">
+                    <img src="{% static 'assets_admin/assets/images/users/avatar.jpg' %}" alt="John Doe"/>
+                </div>
+                <div class="profile-data">
+                    <div class="profile-data-name">Gracegul Gathering</div>
+                    <div class="profile-data-title">Wedding Event Management</div>
+                </div>
+                <div class="profile-controls">
+                    <a href="pages-profile.html" class="profile-control-left"><span class="fa fa-info"></span></a>
+                    <a href="pages-messages.html" class="profile-control-right"><span class="fa fa-envelope"></span></a>
+                </div>
+            </div>                                                                        
+        </li>
+       
+        <li class="xn-title">
+          <a href="index.html"><span class="fa fa-desktop"></span> <span class="xn-text">Dashboard</span></a>                        
+      </li>                    
+      <li class="xn-openable active">
+          <a href="#"><span class="fa fa-pencil-square-o"></span> <span class="xn-text">Event Management</span></a>
+          <ul>
+             
+              <li><a href="{% url 'bookingList1' %}"><span class="fa fa-users"></span> Booking List</a></li>                                
+          </ul>
+      </li>
+      <li class="xn-openable">
+          <a href="#"><span class="fa fa-user"></span> <span class="xn-text">User Management</span></a>
+          <ul>
+             
+              <li><a href="{% url 'userList' %}"><span class="fa fa-file"></span>User List </a></li>                                
+          </ul>
+      </li>
+      <li class="xn-openable">
+        <a href="#"><span class="fa fa-square"></span> <span class="xn-text">vendor Management</span></a>
+        <ul>
+           
+            <li><a href="{% url 'vendorsAddList' %}"><span class="fa fa-list-alt"></span>Add & List</a></li>  
+                                                                      
+        </ul>
+
+    </li>
+      <li class="xn-openable">
+          <a href="#"><span class="fa fa-pencil"></span> <span class="xn-text">Feedback & subscription</span></a>
+          <ul>
+             
+              <li><a href="{% url 'feedbackList' %}"><span class="fa fa-list-alt">Feedback</span></a></li>                                
+              <li><a href="feedback.html"><span class="fa fa-list-alt">Email Subscription</span></a></li>                                
+          </ul>
+      </li>
+      <li class="xn-openable">
+          <a href="#"><span class="fa fa-random"></span> <span class="xn-text">Page Modifications</span></a>
+          <ul>
+             
+              <li><a href="packupdate.html"><span class="fa fa-magic"></span>Theme</a></li> 
+              <li><a href="#"><span class="fa fa-image"></span>Gallery</a></li>                                
+          </ul>
+      </li>
+      
+        
+
+        
+        <li class="xn-title">Settings</li>
+        <li>
+            <a href="{% url 'changePassword' %}"><span class="fa fa-key"></span> <span class="xn-text">Change Password</span></a>
+        </li>   
+        <li>
+        <a href="#"><span class="fa fa-key"></span> <span class="xn-text">Log Out</span></a>
+        </li>        
+        
+        
+    </ul>
+    <!-- END X-NAVIGATION -->
+</div>

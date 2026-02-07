@@ -1,0 +1,106 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link rel="stylesheet" href="{% static 'assets_general/login.css' %}" >
+
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'> 
+<style>
+        .input-box{
+            position: relative;
+
+        }
+
+
+        .icon{
+            position: absolute;
+            left: 15px; /* Adjust the left position as needed */
+            top: 50%;
+            transform: translateY(-50%);
+            transition: left 0.3s ease;
+
+
+        }
+    
+
+.input-box input:focus + .icon {
+    left: -25px; /* Adjusted position when input is focused */
+}
+       
+
+    
+    
+    @keyframes slide {
+        0%, 20%, 100% {
+            background: url('{% static "assets_general/login_img/cc.jpg" %}') center/cover;
+        }
+
+        25%, 45% {
+            background: url('{% static "assets_general/login_img/bb.jpeg" %}') center/cover;
+        }
+
+        50%, 70% {
+            background: url('{% static "assets_general/login_img/4.jpg" %}') center/cover;
+        }
+
+        75%, 95% {
+            background: url('{% static "assets_general/login_img/jgh.jpeg" %}') center/cover;
+        }
+    }
+
+
+
+
+
+
+
+        
+</style>
+    <!-- The upper link connects with the boxicons database -->
+</head>
+<body>
+
+    <div class="background-slider"></div>
+
+    <div class="wrapper">
+        <form action="">
+            <h1>Login</h1>
+            <div class="input-box">
+                <input type="text" class="ipt" placeholder="     Username" required>
+                <span class="icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAgpJREFUSEuNlj1rVEEUhp+DpI6iKVIuksomENtgmcZAIII2NnY2KaKxtAkEAmIQIT8h2Ej8IE3+gEIQC0kVSakIa4pEEITskb0zc3fumY/dWyx3Z87M+Xjf854rTPQIoCNLAdHOSrsXWw7fh6bdw1lTZ9n6MO+ts3Z9FMFwKXpSZ37lDrAF3GqMhW8oz4BP7q/3nYnVODCROtcPgD0EicsiMFBYAT5mw/LGzkG5SldFOVW4VrD5CdwE/oZLMhi4MLNpCiso+8HAZIC6U0vAYSnKtkTZJIQnorzwF2VwbsBcF2Wn4Vgeg5SCji3N+jLwYQyT7wIHjpDq6VtkURLFNPAduFFw8gthDuVibIkMEvF994E3GTYPQFZB3xXK22STbTR3IP5lEdj2fXAJHAMbwOdOe7enuk0fXVdvujTLThBZNlakwlS9xS2TXwJQB+QY/U4GM6BPBRYU5oHrpld+g3xF9AjlJdC3frzYecnrquND4DUwXdI4c9kZyCPQ97aMbYmii9aAV+GCkooU0Lon8DYQJHRTBI70QE8ErgT1LwlZKhtNJf6I0lOkH7Tdit0u8HhM51a3BZ4rshkmkmGR/ACdrdMxHWcG/C/A7aBLdh78A6bqda/suq3zITlC/a2DRBQrrVQrlXjtq81kw5PSlC/PkgbndB5UiJ8OpfH5WRZN9pER45wdhaPs/wMF7s8f22vKlwAAAABJRU5ErkJggg=="/> </span>
+            <!-- The upper img tag represent the user icon -->
+            </div>
+            <div class="input-box">
+                <input type="password" placeholder="      Password" required>
+                <span class="icon"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAdhJREFUSEuNlTFKBTEQhr/xCmIhgiAW2noFG+1sxDsIVvIaeY2ihWJhpXewsnug4BUsbOxEQazEG0hkN9lkkslGX/FgZ5P5Z+b/51+h/AngUjA+6ngRtK9SRKDIGHOPxYuK/jjWvc4xOkjXNZHd3EXYF8dmaO4RuAa5MycVfpfBA0SMolmPdAkyyRLFIjgGTnSG2sRbNOwBt6HFU+AmHD4ApiG+JfCgaMvwYgcaxffR/z8JbDg4RLiK5PsDU+AMuBfYzgFSixYgJ+0HmANZAPdVDHPRIZ+I+xbHfA9QkZzlwM99yOXCY39OdTbkSifNoGM5Vmcq8leCfpLieuHl+tGVjVTXlTzaQcimACr9aZmq+e4A5yDrrZW245YXcBNgpodZU9GHwNJAWqSk6hlGe68Cq3pcdpOzsseNpLFcmf34B62cAsBaU9X1SjvQ14yKXMsdW2uvXKcAqGs/l11pfyO698LJ7Nrod5CmcVm/gI0RVXarZtfOfnDSNhlTq5LU6gAXchTcjMlUx/1K+60O8YaKmhZSZyAts1WRSvcOLNc2IN7PZZ3AhDccK30g6yA3+s4qLoC1f1Ga0j8DRwIzOyLNarX5Yhn1dzuXuLGvmorqu2wpGSslK/cXUxLSHChYeXIAAAAASUVORK5CYII="/></span>
+            <!-- The upper img tag represent the lock icon -->
+            </div>
+            
+            <div class="remember-forgot">
+                <label >
+                    <input type="checkbox"> Remember me
+                </label>
+                <a href="{% url 'resetPassword' %}">Forgot Password</a>
+            </div>
+                <button type="submit" class="btn">Login</button>
+
+                <div class="register-link" >
+                    <p> Don't have an account? <a href="{% url 'signup' %}">Register</a> </p>
+                </div>
+        </form>
+    </div>
+   <script>
+    document.querySelector('.input-box input').addEventListener('input', function() {
+    if (this.value.trim() !== '') {
+        document.querySelector('.icon').style.left = '-25px';
+    } else {
+        document.querySelector('.icon').style.left = '10px';
+    }
+});
+   </script>
+</body>
+</html>

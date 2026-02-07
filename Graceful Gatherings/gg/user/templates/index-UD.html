@@ -1,0 +1,477 @@
+{% load static %}
+{% include "headerDash.html" %}
+
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        
+        <!-- Spinner End -->
+
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-xxl position-relative p-0">
+
+            {% include "nav-UD.html" %}
+            {% comment %} <nav class="navbar navbar-expand-lg navbar-light px-4 px-lg-5 py-3 py-lg-0">
+                <a href="" class="navbar-brand p-0">
+                    <h1 class="m-0">GG</h1>
+                    <!-- <img src="img/logo.png" alt="Logo"> -->
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                    <span class="fa fa-bars"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <div class="navbar-nav mx-auto py-0" style="color: #c7a4a6;">
+                        <a href="index.html" class="nav-item nav-link active">Home</a>
+                        <a href="about.html" class="nav-item nav-link">Profile</a>
+                        <a href="packageList.html" class="nav-item nav-link">packages</a>
+                        <a href="testimonial.html" class="nav-item nav-link">Feedback</a>
+                        
+                        
+                    </div>
+                    <a href="" class="btn rounded-pill py-2 px-4 ms-3 d-none d-lg-block">Logout</a>
+                </div>
+            </nav> {% endcomment %}
+
+            <div class="container-xxl bg-primary hero-header">
+                <div class="container px-lg-5">
+                    <div class="row g-5 align-items-end">
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <h1 class="text mb-4 animated slideInDown" style="color: #553a31; font-family: Verdana; font-size: 80px;">Graceful Gatherings</h1>
+                            <p class="text pb-3 animated slideInDown" style="color: #c7a4a6; font-size: 20px;">We ensure your wedding day is flawless with personalized planning, creative touches, and unwavering support, creating unforgettable moments for you.</p>
+                            <a href="login.html" class="btn btn-secondary py-sm-3 px-sm-5 rounded-pill me-3 animated slideInLeft">Book Now!</a>
+                            <a href="contact.html" class="btn btn-light py-sm-3 px-sm-5 rounded-pill animated slideInRight">Contact Us</a>
+                        </div>
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <img class="img-fluid animated zoomIn" src="{% static 'assets/img/t1.jpeg' %}" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- Feature Start -->
+        <div class="container-xxl py-5">
+            <div class="container py-5 px-lg-5">
+                <div class="row g-4">
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <!-- <i class="fa fa-3x fa-mail-bulk text-primary mb-4"></i> -->
+                            <h5 class="mb-3">Experience: Wedding Mastery</h5>
+                            <p class="m-0">Trust our seasoned team's rich experience to curate flawless weddings, mastering challenges and turning dreams into seamless reality</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <!-- <i class="fa fa-3x fa-search text-primary mb-4"></i> -->
+                            <h5 class="mb-3">Personalized Service</h5>
+                            <p class="m-0">Tailored solutions to bring your unique vision to life, ensuring a truly personalized and unforgettable celebration.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <!-- <i class="fa fa-3x fa-laptop-code text-primary mb-4"></i> -->
+                            <h5 class="mb-3">Reliability</h5>
+                            <p class="m-0">Trust in our commitment to reliability, professionalism, and exceptional customer service throughout the wedding planning journey</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Feature End -->
+
+
+        <!-- About Start -->
+        <div class="container-xxl py-2">
+            <div class="container py-5 px-lg-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <!-- <p class="section-title text-secondary">About Us<span></span></p> -->
+                        <h1 class="mb-5">How We Help You To Make Your Day !</h1>
+                        <p class="mb-4">We make your day unforgettable by offering personalized wedding planning, exquisite decor, seamless coordination, and exceptional services, ensuring every moment is perfect</p>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <p class="mb-2">Creativity</p>
+                                <p class="mb-2">96%</p>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <p class="mb-2">Planning</p>
+                                <p class="mb-2">98%</p>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-secondary" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <div class="skill mb-4">
+                            <div class="d-flex justify-content-between">
+                                <p class="mb-2">Task Execution</p>
+                                <p class="mb-2">99%</p>
+                            </div>
+                            <div class="progress">
+                                <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                        </div>
+                        <!-- <a href="" class="btn btn-primary py-sm-3 px-sm-5 rounded-pill mt-3">Read More</a> -->
+                    </div>
+                    <div class="col-lg-6">      
+                        <img class="img-fluid wow zoomIn" data-wow-delay="0.5s" src="{% static 'assets/img/s-1.jpg' %}"> 
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- About End -->
+
+
+        <!-- Facts Start -->
+        <div class="container-xxl bg-primary fact py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="container py-5 px-lg-5">
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.1s">
+                        <i class="fa fa-certificate fa-3x text mb-3" style="color: #c7a4a6;"></i>
+                        <h1 class="text mb-2" data-toggle="counter-up" style="color: #553a31";>369</h1>
+                        <p class="text mb-0" style="color: #c7a4a6;">Years Experience</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.3s">
+                        <i class="fa fa-users-cog fa-3x text mb-3" style="color: #c7a4a6;"></i>
+                        <h1 class="text mb-2" data-toggle="counter-up" style="color: #553a31";>2234</h1>
+                        <p class="text mb-0" style="color: #c7a4a6;">Team Members</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.5s">
+                        <i class="fa fa-users fa-3x text mb-3" style="color: #c7a4a6;"></i>
+                        <h1 class="text mb-2" data-toggle="counter-up" style="color: #553a31";>331234</h1>
+                        <p class="text mb-0" style="color: #c7a4a6;">Satisfied Clients</p>
+                    </div>
+                    <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.7s">
+                        <i class="fa fa-check fa-3x text mb-3" style="color: #c7a4a6;"></i>
+                        <h1 class="text mb-2" data-toggle="counter-up" style="color: #553a31";>331234</h1>
+                        <p class="text mb-0" style="color: #c7a4a6;">Compleate Projects</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Facts End -->
+
+
+        <!-- Feature Start -->
+        <div class="container-xxl py-5">
+            <div class="container py-5 px-lg-5">
+                <div class="row g-4">
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.1s"  >
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <a href="photography.html">
+                            <!-- <i class="fa fa-3x fa-mail-bulk text-primary mb-4"></i> -->
+                            <i class="fa fa-3x bi bi-camera text-primary mb-4"></i>
+                            <h5 class="mb-3"> <a href="https://crystallinestudio.com/" style="color: #553a31";>Photography</a> </h5>
+                            <p class="m-0">Capturing timeless moments with artful precision. Elevate your wedding experience with our expert photography services.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <!-- <i class="fa fa-3x fa-search text-primary mb-4"></i> -->
+                            <i class="fa fa-3x bi bi-brightness-alt-high text-primary mb-4"></i>
+                            <h5 class="mb-3"> <a href="https://moher.in/" style="color: #553a31";>Fashion and Attire</a> </h5>
+                            <p class="m-0">Exquisite wedding attire services, curating timeless fashion for your special day. Elevate elegance with our expert guidance.</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <i class="fa fa-3x bi bi-geo text-primary mb-4"></i>
+                            <h5 class="mb-3"> <a href="https://www.venuemonk.com/kerala" style="color: #553a31";>Venue</a> </h5>
+                            <p class="m-0">Exquisite wedding venue: Unforgettable celebrations in a captivating space tailored for your special day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container py-5 px-lg-5">
+                <div class="row g-4">
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <i class="fa fa-3x bi bi-car-front text-primary mb-4"></i>
+                            <i class="fa fa-3x fa-truck text-primary mb-4"></i>
+
+                            <h5 class="mb-3"> <a href="https://www.weddingwire.in/wedding-transportation/kerala" style="color: #553a31";>Transporation</a> </h5>
+                            <p class="m-0">Elevate your special day with our exquisite wedding transportation services</p>
+                            <br>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <i class="fa fa-3x fa-search text-primary mb-4"></i>
+                            <h5 class="mb-3"> <a href="https://www.msgoldanddiamonds.com/" style="color: #553a31";>Jwellery</a> </h5>
+                            <p class="m-0">Erat ipsum justo amet stet diam sed stet lorem.</p>
+                            <br>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <i class="fa fa-3x bi bi-egg text-primary mb-4"></i>
+                            <h5 class="mb-3"> <a href="https://paragonrestaurant.in/" style="color: #553a31";>Food</a> </h5>
+                            <p class="m-0">Paragon Food Calicut: Culinary excellence for unforgettable weddings. Exquisite catering service for your special day.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Feature End -->
+
+
+        <!-- Newsletter Start -->
+        <div class="container-xxl bg-primary newsletter py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="container py-5 px-lg-5">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7 text-center">
+                        <!-- <p class="section-title text-white justify-content-center"><span></span>Newsletter<span></span></p> -->
+                        <p class="text mb-4 animated slideInDown" style="color: #553a31; font-size: 60px;"><span>News letter</span></p>
+                        <h1 class="text-center text mb-4" style="color: #553a31;">Stay Always In Touch</h1>
+                        <p class="text mb-4" style="color: #c7a4a6;">we deeply value and respect the trust you've placed in us by reaching out</p>
+                        <div class="position-relative w-100 mt-3">
+                            <input class="form-control border-0 rounded-pill w-100 ps-4 pe-5" type="text" placeholder="Enter Your Email" style="height: 48px;">
+                            <button type="button" class="btn shadow-none position-absolute top-0 end-0 mt-1 me-2"><i class="fa fa-paper-plane text fs-4" style="color: #553a31;"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Newsletter End -->
+
+
+        <!-- Projects Start -->
+        <div class="container-xxl py-5">
+            <div class="container py-5 px-lg-5">
+                <div class="wow fadeInUp" data-wow-delay="0.1s">
+                    <!-- <p class="section-title text-secondary justify-content-center"><span></span>Our Projects<span></span></p> -->
+                    <h1 class="text-center mb-5">Recently Completed Projects</h1>
+                </div>
+                <div class="row mt-n2 wow fadeInUp" data-wow-delay="0.3s">
+                    <!-- <div class="col-12 text-center">
+                        <ul class="list-inline mb-5" id="portfolio-flters">
+                            <li class="mx-2 active" data-filter="*">All</li>
+                            <li class="mx-2" data-filter=".first">Web Design</li>
+                            <li class="mx-2" data-filter=".second">Graphic Design</li>
+                        </ul>
+                    </div> -->
+                </div>
+                <div class="row g-4 portfolio-container">
+                    <div class="col-lg-4 col-md-6 portfolio-item first wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="rounded overflow-hidden">
+                            <div class="position-relative overflow-hidden">
+                                <img class="img-fluid w-100" src="{% static '/assets/img/project-images/g1.jpeg' %}" alt="">
+                                <div class="portfolio-overlay">
+                                    <a class="btn btn-square btn-outline-light mx-1" href="{% static '/assets/img/project-images/g1.jpeg' %}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                    <a class="btn btn-square btn-outline-light mx-1" href=""><i class="fa fa-link"></i></a>
+                                </div>
+                            </div>
+                            <div class="bg-light p-4">
+                                <p class="text fw-medium mb-2" style="color: #553a31";>Navya and Amalnath</p>
+                                <h5 class="lh-base mb-0">Kochi</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio-item second wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="rounded overflow-hidden">
+                            <div class="position-relative overflow-hidden">
+                                <img class="img-fluid w-100" src="{% static '/assets/img/project-images/g10.jpg' %}" alt="">
+                                <div class="portfolio-overlay">
+                                    <a class="btn btn-square btn-outline-light mx-1" href="{% static '/assets/img/project-images/g10.jpg' %}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                    <a class="btn btn-square btn-outline-light mx-1" href=""><i class="fa fa-link"></i></a>
+                                </div>
+                            </div>
+                            <div class="bg-light p-4">
+                                <p class="text fw-medium mb-2" style="color: #553a31";>Suchithra and Deivik nived</p>
+                                <h5 class="lh-base mb-0">Palakkad</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio-item first wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="rounded overflow-hidden">
+                            <div class="position-relative overflow-hidden">
+                                <img class="img-fluid w-100" src="{% static '/assets/img/project-images/g8.jpeg' %}" alt="">
+                                <div class="portfolio-overlay">
+                                    <a class="btn btn-square btn-outline-light mx-1" href="{% static '/assets/img/project-images/g8.jpeg' %}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                    <a class="btn btn-square btn-outline-light mx-1" href=""><i class="fa fa-link"></i></a>
+                                </div>
+                            </div>
+                            <div class="bg-light p-4">
+                                <p class="text fw-medium mb-2" style="color: #553a31";>Tibi and alexandra johnson</p>
+                                <h5 class="lh-base mb-0">Kannur</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio-item second wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="rounded overflow-hidden">
+                            <div class="position-relative overflow-hidden">
+                                <img class="img-fluid w-100" src="{% static '/assets/img/project-images/g4.jpg' %}" alt="">
+                                <div class="portfolio-overlay">
+                                    <a class="btn btn-square btn-outline-light mx-1" href="{% static '/assets/img/project-images/g4.jpg' %}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                    <a class="btn btn-square btn-outline-light mx-1" href=""><i class="fa fa-link"></i></a>
+                                </div>
+                            </div>
+                            <div class="bg-light p-4">
+                                <p class="text fw-medium mb-2" style="color: #553a31";>Sudheesh and Nivedhya</p>
+                                <h5 class="lh-base mb-0">Chittur</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio-item first wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="rounded overflow-hidden">
+                            <div class="position-relative overflow-hidden">
+                                <img class="img-fluid w-100" src="{% static '/assets/img/project-images/g9.jpg' %}" alt="">
+                                <div class="portfolio-overlay">
+                                    <a class="btn btn-square btn-outline-light mx-1" href="{% static '/assets/img/project-images/g9.jpg' %}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                    <a class="btn btn-square btn-outline-light mx-1" href=""><i class="fa fa-link"></i></a>
+                                </div>
+                            </div>
+                            <div class="bg-light p-4">
+                                <p class="text fw-medium mb-2" style="color: #553a31";>Safa and Ahammed zayn</p>
+                                <h5 class="lh-base mb-0">Perinthalmanna</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 portfolio-item second wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="rounded overflow-hidden">
+                            <div class="position-relative overflow-hidden">
+                                <img class="img-fluid w-100" src="{% static '/assets/img/project-images/g7.jpeg' %}" alt="">
+                                <div class="portfolio-overlay">
+                                    <a class="btn btn-square btn-outline-light mx-1" href="{% static '/assets/img/project-images/g7.jpeg' %}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
+                                    <a class="btn btn-square btn-outline-light mx-1" href=""><i class="fa fa-link"></i></a>
+                                </div>
+                            </div>
+                            <div class="bg-light p-4">
+                                <p class="text fw-medium mb-2" style="color: #553a31";>Shibili and Shaira Fathima</p>
+                                <h5 class="lh-base mb-0">Kozhikode</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Projects End -->
+
+
+        <!-- Testimonial Start -->
+        <div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+            <div class="container py-5 px-lg-5">
+                <!-- <p class="section-title text-secondary justify-content-center"><span></span>Testimonial<span></span></p> -->
+                <h1 class="text-center mb-5">What Say Our Clients!</h1>
+                <div class="owl-carousel testimonial-carousel">
+                    <div class="testimonial-item bg-light rounded my-4">
+                        <p class="fs-5"><i class="fa fa-quote-left fa-4x text-primary mt-n4 me-3"></i>Choosing Graceful Gatherings was the best decision we made for our wedding.</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="{% static '/assets/img/testimonial-1.jpg' %}" style="width: 65px; height: 65px;">
+                            <div class="ps-4">
+                                <h5 class="mb-1">Client Name</h5>
+                                <span>Profession</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-light rounded my-4">
+                        <p class="fs-5"><i class="fa fa-quote-left fa-4x text-primary mt-n4 me-3"></i>Opting for Graceful Gatherings proved to be the highlight of our wedding planning, representing an unparalleled decision for our special day.</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="{% static '/assets/img/testimonial-2.jpg' %}" style="width: 65px; height: 65px;">
+                            <div class="ps-4">
+                                <h5 class="mb-1">Client Name</h5>
+                                <span>Profession</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item bg-light rounded my-4">
+                        <p class="fs-5"><i class="fa fa-quote-left fa-4x text-primary mt-n4 me-3"></i>Our wedding was a dream come true, thanks to the incredible team at Graceful Gatherings Wedding Event Company. From the planning to the execution, every detail was flawlessly executed</p>
+                        <div class="d-flex align-items-center">
+                            <img class="img-fluid flex-shrink-0 rounded-circle" src="{% static '/assets/img/testimonial-3.jpg' %}" style="width: 65px; height: 65px;">
+                            <div class="ps-4">
+                                <h5 class="mb-1">Client Name</h5>
+                                <span>Profession</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+
+
+        <!-- Team Start -->
+        <div class="container-xxl py-5">
+            <div class="container py-5 px-lg-5">
+                <div class="wow fadeInUp" data-wow-delay="0.1s">
+                    <!-- <p class="section-title text-secondary justify-content-center"><span></span>Our Team<span></span></p> -->
+                    <h1 class="text-center mb-5">Our Team Members</h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="team-item bg-light rounded">
+                            <div class="text-center border-bottom p-4">
+                                <img class="img-fluid rounded-circle mb-4" src="{% static '/assets/img/ourTeam-0/Tibi.jpg' %}" alt="">
+                                <h5>Tibi</h5>
+                                <span>CEO & Founder</span>
+                            </div>
+                            <div class="d-flex justify-content-center p-4">
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="team-item bg-light rounded">
+                            <div class="text-center border-bottom p-4">
+                                <img class="img-fluid rounded-circle mb-4" src="{% static '/assets/img/ourTeam-0/safa.jpg' %}" alt="">
+                                <h5>Safa</h5>
+                                <span>Manager</span>
+                            </div>
+                            <div class="d-flex justify-content-center p-4">
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="team-item bg-light rounded">
+                            <div class="text-center border-bottom p-4">
+                                <img class="img-fluid rounded-circle mb-4" src="{% static '/assets/img/ourTeam-0/Thasleem.jpg' %}" alt="">
+                                <h5>Thasleem</h5>
+                                <span>SEO Expert</span>
+                            </div>
+                            <div class="d-flex justify-content-center p-4">
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-instagram"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Team End -->
+        
+
+        <!-- Footer Start -->
+       {% include "footerDash.html" %}
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-secondary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <!-- JavaScript Libraries -->
+
+    {% include "scripts.html" %}
+
+    <!-- Template Javascript -->
+</body>
+
+</html>

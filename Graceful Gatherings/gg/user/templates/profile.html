@@ -1,0 +1,181 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+{% include "headerDash.html" %}
+
+<body>
+    <div class="container-xxl bg-white p-0">
+        <!-- Spinner Start -->
+        <!-- <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+            <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+                <span class="sr-only">Loading...</span>
+            </div>
+        </div> -->
+        <!-- Spinner End -->
+
+
+        <!-- Navbar & Hero Start -->
+        <div class="container-xxl position-relative p-0">
+            {% include "nav-UD.html" %}
+
+            <div class="container-xxl bg-primary hero-header">
+                <div class="container px-lg-5">
+                    <div class="row g-5 align-items-end">
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <h1 class="text mb-4 animated slideInDown" style="color: #553a31; font-family: Verdana; font-size: 70px;">Graceful Gatherings</h1>
+                            <p class="text pb-3 animated slideInDown" style="color: #c7a4a6;">We ensure your wedding day is flawless with personalized planning, creative touches, and unwavering support, creating unforgettable moments for you.</p>
+                            <a href="{% url 'createEvent' %}" class="btn btn-secondary py-sm-3 px-sm-5 rounded-pill me-3 animated slideInLeft">Create New Event</a>
+                            <a href="/GG-UserDashboard--fin/testimonial.html" class="btn btn-light py-sm-3 px-sm-5 rounded-pill animated slideInRight">Feedback</a>
+                        </div>
+                        <div class="col-lg-6 text-center text-lg-start">
+                            <img class="img-fluid animated zoomIn" src="{% static 'assets/img/t1.jpeg' %}" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Navbar & Hero End -->
+
+
+        <!-- Feature Start -->
+        <div class="container-xxl py-5"  style="padding-top: 10px;">
+            <div class="container py-5 px-lg-5">
+                <div class="row g-4">
+                    <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="row">             
+                            <div class="col-md-8" style="margin-top: 40px;">
+                              <div class="form-group row">             
+                                <div class="col-lg-3 col-md-4 label">User Name</div>               
+                                <div class="col-lg-9 col-md-8">Tibi</div><br><br>
+                                <div class="col-lg-3 col-md-4 label">Contact No</div>
+                                <div class="col-lg-9 col-md-8">+91 12345678</div><br><br>
+                                <div class="col-lg-3 col-md-4 label">Email</div>
+                                <div class="col-lg-9 col-md-8">connectwithtibi@gmail.com</div><br><br>
+                                <div><button type="button" class="btn btn-outline-primary btn-sm">Update Profile</button></div>
+                              </div> 
+                            </div>
+                            <div class="col-md-4">
+                              <div class="card-body profile-card pt-4 d-flex flex-column align-items-center">
+                                <img src="{% static 'assets/img/user/Tibi - 120.jpg' %}" alt="Profile" class="rounded-circle"><br>
+                                <h4 style="display: flex; justify-content: center; font-weight: bold;">Tibi</h4>               
+                              </div>
+                            </div>               
+                          </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container-xxl py-5">
+            <div class="container py-5 px-lg-5">
+                <div class="row g-12">
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <!-- <i class="fa fa-3x fa-mail-bulk text-primary mb-4"></i> -->
+                            <h5 class="mb-3">Event Details</h5>
+                            <p class="m-0">Couples name</p>
+                            <p class="m-0">22-06-2023</p>
+                            <p class="m-0">Location</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <!-- <i class="fa fa-3x fa-search text-primary mb-4"></i> -->
+                            <h5 class="mb-3">Package Details</h5>
+                            <p class="m-0">Premium</p>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <!-- <i class="fa fa-3x fa-laptop-code text-primary mb-4"></i> -->
+                            <h5 class="mb-3">Actions</h5>
+                            <a href="" class="btn btn-outline-info py-sm-3 px-sm-5 rounded-pill me-3 animated slideInLeft">View</a>
+                            <a href="" class="btn btn-outline-success py-sm-3 px-sm-5 rounded-pill animated slideInRight">Update</a> <br><br>                      
+                            <a href="" class="btn btn-outline-danger py-sm-3 px-sm-5 rounded-pill animated slideInRight">Cancel</a>                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Feature End -->
+
+        <div class="container-xxl py-5">
+            <div class="container py-5 px-lg-5">
+                <div class="row g-12">
+                    <div class="col-lg-12 wow fadeInUp" data-wow-delay="0.1s">
+                        <div class="feature-item bg-light rounded text-center p-4">
+                            <div class="card-body">
+                                <h5 class="card-title">Booking <span>| History</span></h5>
+              
+                                <table class="table table-borderless datatable">
+                                  <thead>
+                                    <tr>
+                                      <th scope="col">#</th>
+                                      <th scope="col">Couples id</th>
+                                      <th scope="col">Location</th>
+                                      <th scope="col">Package</th>
+                                      <th scope="col">Booking Date</th>
+                                      <th scope="col">Event Date</th>
+                                      <!-- <th scope="col">Status</th> -->
+                                      <th scope="col">Action</th>
+                                    </tr>
+                                  </thead>
+                                  <tbody>
+                                    <tr>
+                                      <th scope="row"><a href="#">#2457</a></th>
+                                      <td>Wedding</td>
+                                      <td>abc</td>
+                                      <td>Basic</td>
+                                      <td>02/22/23</td>
+                                      <td>02/22/23</td>
+                                      <!-- <td><span class="badge bg-success">Booked</span></td> -->
+                                      <td>
+                                        <button type="button" class="btn btn-outline-info btn-sm">View</button>
+                                        <!-- <button type="button" class="btn btn-outline-danger btn-sm">Delete</button> -->
+                                      </td>
+              
+                                    </tr>
+                                    <tr>
+                                      <th scope="row"><a href="#">#2457</a></th>
+                                      <td>Wedding</td>
+                                      <td>abc</td>
+                                      <td>Basic</td>
+                                      <td>02/22/23</td>
+                                      <td>02/22/23</td>
+                                      <!-- <td><span class="badge bg-success">Booked</span></td> -->
+                                      <td>
+                                        <button type="button" class="btn btn-outline-info btn-sm">View</button>
+                                        <!-- <button type="button" class="btn btn-outline-danger btn-sm">Delete</button> -->
+                                      </td>
+              
+                                    </tr>
+                                  </tbody>
+                                </table>
+              
+                              </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+       
+        
+
+        <!-- Footer Start -->
+    {% include "footerDash.html" %}
+        <!-- Footer End -->
+
+
+        <!-- Back to Top -->
+        <a href="#" class="btn btn-lg btn-secondary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    </div>
+
+    <!-- JavaScript Libraries -->
+    {% include "scripts.html" %}
+        <!-- Template Javascript -->
+</body>
+
+</html>
